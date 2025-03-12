@@ -7,7 +7,7 @@
 
 Wels catfish (_Silurus glanis_) is the largest freshwater fish found in Europe. It can grow up to 2.5 meters in length and typically lives past 25 years old. They are generalist predators, and can sense their prey even in murky water thanks to their sensitive barbels (the things that look like Salvador Dalí’s moustache). The females defend large territories of suitable breeding habitat (shallow areas with reeds or tree roots for shelter).
 
-![catfish](https://i.ibb.co/xdVVCfS/Catfish.jpg) ![dali](https://i.ibb.co/1ttxwPxH/Dali.jpg)
+<img src="Assets/icon.png" height="200"> ![dali](https://i.ibb.co/1ttxwPxH/Dali.jpg)
 
 Figure 1: a) head of a Wels Catfish. B) Everyone’s favourite wacky Spanish surrealist painter, Salvador Dali.
 
