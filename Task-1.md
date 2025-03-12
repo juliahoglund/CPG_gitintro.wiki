@@ -1,4 +1,3 @@
-# Task 1
 ## Study design
 
 For your first study you have three goals. You would like to gain insight into…
