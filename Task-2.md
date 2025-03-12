@@ -12,7 +12,7 @@ The first thing you do is visualize your data in the form of a Principal Compone
 
 After seeing some pretty colors in your PCA, you feel ready to tackle the dry genetic metrics. You settle on three metrics: the observed heterozygosity (HO), which is the observed proportion of heterozygotic individuals averaged over loci, the nucleotide (or sequence) diversity (π), which is the fraction of sites in the genome that are polymorphic, and finally the proportion of the total genetic diversity that is represented each of the populations (_P_).
 
-Population | HO |   | P
+Population | HO | π | P
 -- | -- | -- | --
 Emån | 0.075 ± 0.010 | 0.0789 | 0.54
 Möckeln | 0.059 ± 0.006 | 0.0576 | 0.48
